@@ -4,7 +4,7 @@
 
 ### Gameserver und Hosting – klein, schnell, persönlich.
 
-[Zum Gamepanel](https://gamepanel.umad.me) · [Discord](https://discord.gg/NEUER-LINK) · [contact@umad.me](mailto:contact@umad.me)
+[Zum Gamepanel](https://gamepanel.umad.me) · [contact@umad.me](mailto:contact@umad.me)
 
 </div>
 
@@ -29,9 +29,9 @@ Postfächer für deine eigene Domain.
 
 ## So startest du
 
-1. Schreib uns auf Discord oder per Mail, welches Spiel du spielen willst und für wie viele Spieler.
+1. Schreib uns per Mail, welches Spiel du spielen willst und für wie viele Spieler.
 2. Wir richten deinen Server ein und schicken dir den Zugang zum Panel.
-3. Loslegen. Wenn was hakt, erreichst du uns auf Discord.
+3. Loslegen. Wenn was hakt, erreichst du uns per Mail.
 
 ---
 
